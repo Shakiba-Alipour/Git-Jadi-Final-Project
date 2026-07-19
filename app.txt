@@ -1,2 +1,5 @@
 Collaboration Demo Project
 Version 1.1
+Mentor: Jadi
+Assignee: Shakiba
+This project demonstrates GitHub collaboration and is the final project of the "Git & Github" course.
